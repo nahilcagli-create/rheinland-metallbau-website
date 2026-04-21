@@ -599,7 +599,20 @@ p {
 }
 
 .home-page .service-grid {
-  grid-template-columns: repeat(5, 1fr);
+  grid-template-columns: repeat(3, 1fr);
+  gap: 24px;
+}
+
+.home-page .service-card {
+  display: grid;
+  align-content: start;
+  gap: 14px;
+  min-height: 360px;
+  padding: 34px;
+}
+
+.home-page .service-card svg {
+  margin-bottom: 12px;
 }
 
 .service-page .hero {
@@ -653,6 +666,34 @@ p {
 
 .reference-page .project-card {
   min-height: 420px;
+}
+
+.project-story-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 22px;
+}
+
+.project-story-card {
+  overflow: hidden;
+  border: 1px solid rgba(168, 168, 168, 0.28);
+  border-radius: var(--radius);
+  background: #fff;
+  box-shadow: var(--shadow-card);
+}
+
+.project-story-card img {
+  aspect-ratio: 1.35;
+}
+
+.project-story-card div {
+  display: grid;
+  gap: 12px;
+  padding: 28px;
+}
+
+.project-story-card p {
+  font-size: 0.94rem;
 }
 
 .about-page .hero {
@@ -1379,7 +1420,8 @@ p {
   }
 
   .solution-list,
-  .project-grid {
+  .project-grid,
+  .project-story-grid {
     grid-template-columns: repeat(2, 1fr);
   }
 
@@ -1443,6 +1485,7 @@ p {
   .service-grid,
   .solution-list,
   .project-grid,
+  .project-story-grid,
   .fact-grid,
   .value-grid,
   .fit-check-grid,
